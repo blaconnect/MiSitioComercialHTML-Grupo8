@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aroma Andino, cafetería y pastelería ficticia del grupo 8.">
+    <title>Registro | Aroma Andino</title>
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" width="160" alt="Logotipo de Aroma Andino: taza, vapor y grano de café.">
+        <h1>Aroma Andino</h1>
+        <p>Cafetería y pastelería. Un momento para compartir.</p>
+        <nav aria-label="Menú principal">
+            <a href="index.html">Inicio</a> |
+            <a href="productos.html">Productos</a> |
+            <a href="contacto.html">Contacto</a> |
+            <a href="registro.html">Registro</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Registro de clientes</h2>
+            <p>Completa el formulario con datos de ejemplo. Esta práctica no crea cuentas.</p>
+            <p>Los campos marcados con un asterisco (*) son obligatorios.</p>
+            <!-- Los datos personales no tienen name para que la simulación no los envíe en la URL. -->
+            <form action="registro.html#confirmacion" method="get">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <p>
+                        <label for="nombres">Nombres *</label><br>
+                        <input type="text" id="nombres" autocomplete="given-name" required>
+                    </p>
+                    <p>
+                        <label for="apellidos">Apellidos *</label><br>
+                        <input type="text" id="apellidos" autocomplete="family-name" required>
+                    </p>
+                    <p>
+                        <label for="correo">Correo electrónico *</label><br>
+                        <input type="email" id="correo" autocomplete="email" required>
+                    </p>
+                    <p>
+                        <label for="edad">Edad (de 18 a 100 años)</label><br>
+                        <input type="number" id="edad" min="18" max="100">
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono</label><br>
+                        <input type="tel" id="telefono" autocomplete="tel">
+                    </p>
+                    <p>
+                        <label for="clave">Contraseña (mínimo 8 caracteres) *</label><br>
+                        <input type="password" id="clave" minlength="8"
+                               autocomplete="new-password" required>
+                    </p>
+                    <p>
+                        <label for="nacimiento">Fecha de nacimiento</label><br>
+                        <input type="date" id="nacimiento">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Preferencias</legend>
+                    <p>
+                        <label for="categoria">Categoría de interés</label><br>
+                        <select id="categoria">
+                            <option value="">Selecciona una categoría</option>
+                            <option value="calientes">Bebidas calientes</option>
+                            <option value="frias">Bebidas frías</option>
+                            <option value="postres">Postres</option>
+                        </select>
+                    </p>
+                    <fieldset>
+                        <legend>Género</legend>
+                        <!-- Solo se envía un valor vacío: las opciones se agrupan sin transmitir la elección. -->
+                        <input type="radio" id="genero-mujer" name="genero" value="">
+                        <label for="genero-mujer">Mujer</label><br>
+                        <input type="radio" id="genero-hombre" name="genero" value="">
+                        <label for="genero-hombre">Hombre</label><br>
+                        <input type="radio" id="genero-otro" name="genero" value="">
+                        <label for="genero-otro">Otra identidad</label><br>
+                        <input type="radio" id="genero-no-indicar" name="genero" value="" checked>
+                        <label for="genero-no-indicar">Prefiero no indicar</label>
+                    </fieldset>
+                    <p>
+                        <label for="comentarios">Comentarios</label><br>
+                        <textarea id="comentarios" rows="4" cols="40"
+                                  maxlength="1000"></textarea>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Aceptación</legend>
+                    <p>
+                        <input type="checkbox" id="terminos" required>
+                        <label for="terminos">Acepto los términos de esta simulación *</label>
+                    </p>
+                    <p><a href="#condiciones">Leer términos de la práctica</a></p>
+                </fieldset>
+                <p>
+                    <button type="submit">Registrar</button>
+                    <button type="reset">Limpiar</button>
+                </p>
+            </form>
+        </section>
+        <section id="condiciones">
+            <h2>Términos de la práctica</h2>
+            <p>
+                Este formulario tiene fines educativos. Se deben utilizar datos de
+                ejemplo y una contraseña de prueba. No se realizan compras, no se
+                crean cuentas y no se guarda la información ingresada.
+            </p>
+        </section>
+        <section id="confirmacion">
+            <h2>Sobre el registro simulado</h2>
+            <p>
+                El botón Registrar permite comprobar las validaciones del navegador.
+                Al completar los campos correctamente se regresa a esta sección.
+                No se ha creado una cuenta de cliente.
+            </p>
+            <p><a href="registro.html">Volver al formulario</a></p>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>Aroma Andino · Grupo 8 · Diseño de Sitios Web · 2026.</p>
+        <p>Negocio ficticio creado para una actividad académica.</p>
+    </footer>
+</body>
+</html>
